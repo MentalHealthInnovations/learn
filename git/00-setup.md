@@ -18,7 +18,7 @@ Any version from the last few years is fine. Nothing here depends on a recent fe
 
 ```
 git config --global user.name "Your Name"
-git config --global user.email "you@mhiuk.org"
+git config --global user.email "you@example.org"
 ```
 
 Every commit you make carries that name and address, and they are part of the commit forever: changing the setting afterwards does not change commits already made. Use your work address rather than a personal one, because this repository is public.
